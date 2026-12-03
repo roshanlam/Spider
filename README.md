@@ -1,8 +1,22 @@
-# 🕷️ Spider
+# Spider — AI-Native Distributed Web Intelligence Platform
 
 <p align="center">
   <img src="spider.png" />
 </p>
+
+> A distributed web operating system, not just a scraper.
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Spider demo: launch a crawl, watch it live, ask it anything" width="800" />
+</p>
+
+Spider is an enterprise-grade, AI-native platform for crawling the web at scale, understanding content semantically, extracting structured knowledge, and powering RAG systems, autonomous agents, and next-generation search.
+
+```
+Discover → Crawl → Render → Parse → Understand → Extract
+→ Enrich → Index → Summarize → Store → Monitor
+→ Retrieve → Answer → Feed Agents → Power RAG
+```
 
 <p align="center">
   <strong>A modern, scalable, and extensible web crawler for efficient distributed crawling and data extraction</strong>
